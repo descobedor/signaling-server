@@ -1,0 +1,18 @@
+{
+  "name": "signal-server",
+  "version": "1.0.0",
+  "description": "Servidor WebSocket para Waiter/Customer",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "uuid": "^9.0.0",
+    "ws": "^8.13.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
